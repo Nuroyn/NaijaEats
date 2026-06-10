@@ -1,0 +1,21 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">NaijaEats app icon</title>
+  <desc id="desc">A green rounded-square app icon with a warm food bowl mark.</desc>
+  <defs>
+    <linearGradient id="icon-bg" x1="72" y1="64" x2="440" y2="448" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E7A3A"/>
+      <stop offset="1" stop-color="#085D2B"/>
+    </linearGradient>
+    <linearGradient id="bowl" x1="162" y1="297" x2="350" y2="297" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F5EF"/>
+      <stop offset="1" stop-color="#DDF4E7"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="32" y="32" width="448" height="448" rx="112" fill="url(#icon-bg)"/>
+  <path d="M142 225C142 165.353 190.353 117 250 117C310.432 117 359.329 166.631 360 227C331.822 212.438 300.854 204.315 268.311 204.315C214.348 204.315 165.892 224.074 142 253.997V225Z" fill="#F2B134"/>
+  <path d="M250 94C270.582 121.313 279.019 143.174 275.324 165.84C262.246 150.988 246.303 141.912 227.51 138.846C228.138 119.749 235.848 104.778 250 94Z" fill="#F7F5EF"/>
+  <path d="M177 247H335C331.949 323.38 296.192 376 251 376C205.808 376 170.051 323.38 177 247Z" fill="url(#bowl)"/>
+  <path d="M157 245.25C157 234.632 165.632 226 176.25 226H335.75C346.368 226 355 234.632 355 245.25C355 255.868 346.368 264.5 335.75 264.5H176.25C165.632 264.5 157 255.868 157 245.25Z" fill="#F7F5EF"/>
+  <path d="M198 388H304" stroke="#F7F5EF" stroke-width="20" stroke-linecap="round"/>
+</svg>
